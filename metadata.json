@@ -1,0 +1,8 @@
+{
+  "name": "Mystiheena",
+  "description": "Mystiheena — Tarot, Spells & Spiritual Consultancy in Delhi, India. Vintage luxury spiritual guidance, rituals, gallery, reviews, and WhatsApp consultation booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

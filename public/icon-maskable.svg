@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="mbg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#4B1025" />
+      <stop offset="62%" stop-color="#240A13" />
+      <stop offset="100%" stop-color="#12070A" />
+    </radialGradient>
+    <linearGradient id="mgold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5CC91" />
+      <stop offset="55%" stop-color="#C9A45C" />
+      <stop offset="100%" stop-color="#A6823F" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#mbg)" />
+  <g transform="translate(51.2, 51.2) scale(0.8)">
+    <circle cx="256" cy="256" r="196" stroke="url(#mgold)" stroke-width="5" stroke-opacity="0.7" />
+    <circle cx="256" cy="256" r="168" stroke="#C9A45C" stroke-width="2.5" stroke-dasharray="6 12" stroke-opacity="0.55" />
+    <path d="M294 148C234 148 186 196 186 256C186 316 234 364 294 364C250 374 202 356 178 318C154 280 156 232 182 195C208 158 252 139 294 148Z" fill="url(#mgold)" />
+    <path d="M326 196L334 226L364 234L334 242L326 272L318 242L288 234L318 226Z" fill="#E5CC91" />
+    <circle cx="256" cy="76" r="5" fill="#E5CC91" />
+    <circle cx="256" cy="436" r="5" fill="#E5CC91" />
+  </g>
+</svg>

@@ -1,0 +1,1066 @@
+# MYSTIHEENA — COMPLETE WEBSITE UPDATE & DEVELOPMENT MASTER PROMPT
+
+Update my existing **MYSTIHEENA** website. Do not create a new website or remove existing working features. Preserve the existing brand identity, pages, animations, backend, database, gallery, reviews, booking system, WhatsApp integration, and admin dashboard.
+
+This is a full-stack website update. All features must work with real database functionality, not just attractive UI.
+
+The website must look premium, mystical, elegant, professional, responsive, and human-designed — never like a generic AI-generated template.
+
+---
+
+# 1. BRAND IDENTITY & DESIGN
+
+Brand name: **MYSTIHEENA**
+
+Location: Delhi, India  
+WhatsApp: +91 98111 21756  
+Instagram: mystiheena
+
+Design direction:
+- Premium mystical and spiritual aesthetic.
+- Deep maroon, burgundy, black, antique gold and warm ivory.
+- Elegant typography and luxurious spacing.
+- Beautiful Tarot-inspired visual elements.
+- Subtle celestial illustrations, moons, stars, candles and ornamental details.
+- Smooth page transitions and polished interactions.
+- Fully responsive on mobile, tablet and desktop.
+
+Use this colour palette:
+
+- Deep background: #16090C
+- Dark maroon: #240A13
+- Burgundy: #4B1027
+- Antique gold: #C9A45C
+- Light gold: #E5CC91
+- Warm ivory: #F5EBDD
+
+Do not make the design overly crowded. Maintain readability and easy navigation.
+
+# 2. PERSONAL STORY — ABOUT MYSTIHEENA
+
+Add the following story to the About page. Preserve the wording and present it beautifully with elegant typography, a mystical background, subtle animations and a premium layout.
+
+## The Story of Mystiheena ✦
+
+My journey began at the age of 16 with a simple Tarot deck and an endless curiosity for the mystical world. What started with Tarot gradually blossomed into a deeper exploration of spellcraft, ancient traditions, herbs, rituals and connections with different deities.
+
+Over the years, my passion grew into a beautiful journey of learning, practising and discovering the many layers of spirituality.
+
+Mystiheena is a reflection of that journey — where Tarot meets magic, ancient wisdom meets intuition, and the mystical is never forgotten.
+
+And the journey is still unfolding… 🌙
+
+🔮 MYSTIHEENA
+
+Do not invent qualifications, certificates, professional credentials or achievements. Use only genuine practitioner photographs supplied by me.
+
+# 3. SERVICES PAGE — COMPLETE SERVICE CATALOGUE
+
+This is a major update.
+
+Create a premium Services page containing **nine separate service categories**.
+
+Each category must have:
+- Its own visually attractive category card.
+- Category name and short description.
+- Relevant mystical image or illustration.
+- Smooth hover and reveal animation.
+- A clear View Services button.
+- A dedicated category detail view or page.
+- A complete list of the services belonging to that category.
+
+When a visitor clicks a category, display every service in that category.
+
+When a visitor clicks an individual service, open a dedicated service detail panel or page showing:
+- Service name.
+- Category name.
+- Description.
+- Purpose or intention.
+- Available duration, where applicable.
+- Price or package, if configured.
+- Important information and disclaimer.
+- Book This Service button.
+
+The Book This Service button must open the separate Spell Booking Form and automatically select the chosen service.
+
+Do not invent prices, service durations or guaranteed outcomes. These must be configurable by the admin.
+
+## CATEGORY 1 — CANDLE MAGIC RITUALS
+
+Create the following subcategories and services.
+
+### ❤️ Love & Relationship Spells
+
+1. Love Attraction Spell
+2. Love Binding Spell
+3. Obsession Spell
+4. Reconciliation Spell
+5. Communication Spell
+6. Return to Me Spell
+7. Ex Lover Return Spell
+8. Marriage Attraction Spell
+9. Commitment Spell
+10. Passion Spell
+11. Harmony Spell
+12. Third Party Removal Spell
+13. Separation Spell
+14. Breakup Spell
+15. Cord Cutting Spell
+16. Loyalty Spell
+17. Sweetening Spell
+18. Reconnection Spell
+19. Mind Magic Spell
+20. Love Healing Spell
+21. Soulmate Attraction Spell
+22. Relationship Healing Spell
+23. No Interference Spell
+24. Attraction Spell
+
+### 💰 Money & Business Spells
+
+1. Money Attraction Spell
+2. Wealth & Abundance Spell
+3. Business Success Spell
+4. Job Attraction Spell
+5. Promotion Spell
+6. Fast Luck Spell
+7. Road Opener Spell
+8. Financial Blockage Removal Spell
+9. Debt Relief Spell
+10. Gold Attraction Spell
+11. Prosperity Spell
+12. Client Attraction Spell
+13. Sales Boost Spell
+14. Money Reversal Spell
+15. Success Manifestation Spell
+16. Unexpected Money Spell
+17. Career Growth Spell
+18. Opportunity Attraction Spell
+19. Financial Stability Spell
+20. Abundance Manifestation Spell
+
+### ✨ Beauty & Glamour Spells
+
+1. Glamour Spell
+2. Beauty Spell
+3. Magnetic Aura Spell
+4. Self-Love Spell
+5. Confidence Spell
+6. Charm Spell
+7. Magnetism Spell
+8. Personal Attraction Spell
+9. Charisma Spell
+10. Aura Enhancement Spell
+11. Popularity Spell
+12. Social Attraction Spell
+
+### 🛡️ Protection & Cleansing Spells
+
+1. Protection Spell
+2. Evil Eye Removal Spell
+3. Negativity Removal Spell
+4. Curse Breaking Spell
+5. Hex Breaking Spell
+6. Return to Sender Spell
+7. Spiritual Cleansing Spell
+8. Aura Cleansing Spell
+9. Psychic Cleansing Spell
+10. Karmic Release Spell
+11. Energy Reversal Spell
+12. Blockage Removal Spell
+13. Uncrossing Spell
+14. Warding Spell
+
+### 🎓 Education & Personal Success Spells
+
+1. Exam Success Spell
+2. Student Success Spell
+3. Focus & Concentration Spell
+4. Memory Enhancement Spell
+5. Academic Excellence Spell
+6. Wisdom & Intelligence Spell
+7. Wish Fulfilment Spell
+8. Confidence & Motivation Spell
+9. Goal Achievement Spell
+10. New Beginning Spell
+
+### 🌙 General & Special Spells
+
+1. Full Moon Spell
+2. New Moon Spell
+3. Manifestation Spell
+4. Wish Fulfilment Spell
+5. Road Opener Spell
+6. Luck Attraction Spell
+7. Blockage Removal Spell
+8. Peace & Harmony Spell
+9. Emotional Healing Spell
+10. Spiritual Awakening Spell
+11. Energy Clearing Spell
+12. Opportunity Attraction Spell
+
+## CATEGORY 2 — LILITH RITUALS
+
+### ✨ Beauty & Glamour
+
+1. Lilith Beauty Ritual
+2. Lilith Glamour Spell
+3. Lilith Magnetic Aura Ritual
+4. Lilith Eternal Beauty Ritual
+5. Lilith Charm & Attraction Spell
+6. Lilith Feminine Magnetism Ritual
+7. Lilith Confidence & Empowerment Spell
+8. Lilith Seduction Ritual
+9. Lilith Charisma Spell
+10. Lilith Enchantress Ritual
+
+### ❤️ Love & Attraction
+
+1. Lilith Love Attraction Spell
+2. Lilith Passion Ritual
+3. Lilith Obsession Spell
+4. Lilith Desire & Magnetism Spell
+5. Lilith Sexual Magnetism Ritual
+6. Lilith Romantic Attraction Spell
+7. Lilith Self-Love Ritual
+8. Lilith Relationship Empowerment Spell
+
+### 👑 Power & Personal Magnetism
+
+1. Lilith Personal Power Ritual
+2. Lilith Dominance & Authority Spell
+3. Lilith Inner Strength Ritual
+4. Lilith Fearlessness Spell
+5. Lilith Shadow Work Ritual
+6. Lilith Independence Ritual
+7. Lilith Personal Transformation Spell
+8. Lilith Intuition Enhancement Ritual
+
+### 🛡️ Protection & Shadow Work
+
+1. Lilith Protection Ritual
+2. Lilith Shadow Healing Spell
+3. Lilith Negative Energy Cleansing
+4. Lilith Spiritual Empowerment Ritual
+5. Lilith Cord Cutting Ritual
+6. Lilith Liberation Spell
+
+## CATEGORY 3 — APHRODITE RITUALS
+
+### 💗 Love & Romance
+
+1. Aphrodite Love Attraction Spell
+2. Aphrodite Romantic Attraction Ritual
+3. Aphrodite Soulmate Attraction Spell
+4. Aphrodite Passion & Desire Ritual
+5. Aphrodite Relationship Harmony Spell
+6. Aphrodite Reconciliation Ritual
+7. Aphrodite Love Sweetening Spell
+8. Aphrodite Commitment Attraction Ritual
+9. Aphrodite Romantic Connection Spell
+10. Aphrodite Heart Healing Ritual
+
+### ✨ Beauty & Glamour
+
+1. Aphrodite Divine Beauty Ritual
+2. Aphrodite Glamour Spell
+3. Aphrodite Eternal Beauty Ritual
+4. Aphrodite Venusian Glow Ritual
+5. Aphrodite Magnetic Beauty Spell
+6. Aphrodite Feminine Charm Ritual
+7. Aphrodite Goddess Glow Spell
+8. Aphrodite Enchantress Ritual
+9. Aphrodite Self-Image Enhancement Spell
+10. Aphrodite Aura Beautification Ritual
+
+### 💋 Attraction & Magnetism
+
+1. Aphrodite Personal Magnetism Spell
+2. Aphrodite Seduction Ritual
+3. Aphrodite Charisma Enhancement Spell
+4. Aphrodite Irresistible Charm Ritual
+5. Aphrodite Romantic Magnetism Spell
+6. Aphrodite Social Attraction Ritual
+7. Aphrodite Admirer Attraction Spell
+8. Aphrodite Popularity Ritual
+
+### 👑 Self-Love & Feminine Empowerment
+
+1. Aphrodite Self-Love Ritual
+2. Aphrodite Self-Worth Spell
+3. Aphrodite Confidence Ritual
+4. Aphrodite Feminine Empowerment Spell
+5. Aphrodite Inner Beauty Ritual
+6. Aphrodite Divine Feminine Awakening
+7. Aphrodite Emotional Healing Ritual
+8. Aphrodite Personal Radiance Spell
+
+### 🌹 Sensuality & Passion
+
+1. Aphrodite Sensual Awakening Ritual
+2. Aphrodite Passion Revival Spell
+3. Aphrodite Intimacy Enhancement Ritual
+4. Aphrodite Desire Awakening Spell
+5. Aphrodite Romantic Chemistry Ritual
+6. Aphrodite Sensual Magnetism Spell
+
+## CATEGORY 4 — SAINT EXPEDITE 9-DAY NOVENA RITUALS
+
+Display this category with the title:
+
+**Saint Expedite – 9-Day Novena Catalogue**
+
+### 💰 Money & Financial Matters
+
+1. Saint Expedite Money Attraction Novena
+2. Saint Expedite Urgent Money Novena
+3. Saint Expedite Financial Breakthrough Novena
+4. Saint Expedite Debt Relief Novena
+5. Saint Expedite Unexpected Money Novena
+6. Saint Expedite Wealth & Abundance Novena
+7. Saint Expedite Business Success Novena
+8. Saint Expedite Job & Income Novena
+9. Saint Expedite Financial Crisis Novena
+
+### 🌿 Health & Healing
+
+1. Saint Expedite Health & Healing Novena
+2. Saint Expedite Recovery Novena
+3. Saint Expedite Strength & Wellness Novena
+4. Saint Expedite Family Member Healing Novena
+5. Saint Expedite Urgent Health Support Novena
+
+### 🕯️ Emergency Situations
+
+1. Saint Expedite Emergency Help Novena
+2. Saint Expedite Urgent Assistance Novena
+3. Saint Expedite Crisis Resolution Novena
+4. Saint Expedite Immediate Support Novena
+5. Saint Expedite Obstacle Removal Novena
+6. Saint Expedite Difficult Situation Novena
+
+### ✨ Urgent Wishes & Manifestation
+
+1. Saint Expedite Urgent Wish Fulfilment Novena
+2. Saint Expedite Last-Minute Wish Novena
+3. Saint Expedite Fast Luck Novena
+4. Saint Expedite Road Opener Novena
+5. Saint Expedite Urgent Opportunity Novena
+6. Saint Expedite Success & Victory Novena
+
+Display the following information prominently:
+
+**Duration: 9 Consecutive Days**
+
+For urgent petitions involving money, health, emergencies and important wishes.
+
+## CATEGORY 5 — MAA KALI SPELL & HEALING
+
+Display the title:
+
+**Maa Kali Spell & Healing Catalogue**
+
+1. Maa Kali Healing Ritual
+2. Maa Kali Protection Ritual
+3. Maa Kali Mind Magic Spell
+4. Maa Kali Separation Spell
+5. Maa Kali Third Party Removal Spell
+6. Maa Kali Negative Energy Removal
+7. Maa Kali Enemy Removal Ritual
+8. Maa Kali Justice & Truth Ritual
+9. Maa Kali Obstacle Removal Spell
+10. Maa Kali Black Magic Removal
+11. Maa Kali Cord Cutting Ritual
+12. Maa Kali Spiritual Cleansing
+13. Maa Kali Fear & Negativity Release
+14. Maa Kali Strength & Empowerment Ritual
+15. Maa Kali Karmic Release Ritual
+16. Maa Kali Transformation Ritual
+17. Maa Kali Evil Eye Removal
+18. Maa Kali Uncrossing Ritual
+19. Maa Kali Blockage Removal Spell
+20. Maa Kali Shadow Healing Ritual
+
+## CATEGORY 6 — TAROT READING SERVICES
+
+Display the title:
+
+**Mystiheena – Tarot Reading Services**
+
+1. General Question Reading
+2. Love Reading
+3. Ex-Lover Reading
+4. Current Feelings Reading
+5. Thoughts & Intentions Reading
+6. No Contact Reading
+7. Reconciliation Reading
+8. Third Party Reading
+9. Marriage Reading
+10. Future Partner Reading
+11. Career Reading
+12. Job Reading
+13. Business Reading
+14. Money & Finance Reading
+15. Education & Exam Reading
+16. Yes or No Reading
+17. Past, Present & Future Reading
+18. Monthly Prediction Reading
+19. Yearly Prediction Reading
+20. Compatibility Reading
+
+Every Tarot service should have a View Details and Book Reading option.
+
+Tarot appointments must use the separate Tarot Reading Booking Form.
+
+## CATEGORY 7 — SPELL JAR RITUALS
+
+Display the title:
+
+**Mystiheena – Jar Spell Collection**
+
+1. Money Jar
+2. Business Success Jar
+3. Client Attraction Jar
+4. Road Opener Jar
+5. Sweetening Jar
+6. Domination Jar
+7. Glamour Jar
+8. Beauty Jar
+9. Self-Love Jar
+10. Health & Healing Jar
+11. Exam Success Jar
+
+Give this category its own distinctive jar-inspired visual design while maintaining the main brand palette.
+
+## CATEGORY 8 — ADVANCED SPELL RITUALS
+
+Display the title:
+
+**Mystiheena – Advanced Spell Collection**
+
+### ❤️ Love, Obsession & Influence
+
+1. Come to Me – Magnetic Calling Spell
+2. Honey Sweetening & Heart Melting Spell
+3. Irresistible Love Attraction Spell
+4. Obsession & Desire Awakening Spell
+5. Mind Domination & Influence Spell
+6. Return to Me – Reunion Spell
+7. Unbreakable Love Binding Spell
+8. No Contact Breaking & Communication Spell
+9. Third Party Elimination Spell
+10. Separation & Relationship Breaking Spell
+11. Eternal Commitment & Loyalty Spell
+12. Passion Ignition Spell
+
+### 💰 Money, Wealth & Business
+
+1. Money Magnetism & Wealth Drawing Spell
+2. Golden Prosperity Attraction Spell
+3. Business Empire Success Spell
+4. Premium Client Magnet Spell
+5. Financial Breakthrough & Blockage Removal
+6. Road Opener – Pathway to Success Spell
+7. Unexpected Fortune Attraction Spell
+8. Unlimited Opportunities Spell
+
+### 👑 Beauty, Glamour & Magnetism
+
+1. Divine Beauty & Goddess Glamour Spell
+2. Irresistible Magnetic Aura Spell
+3. Enchantress Seduction Spell
+4. Venusian Charm & Attraction Spell
+5. Popularity & Admiration Spell
+6. Supreme Confidence & Personal Magnetism
+
+### 🛡️ Protection & Spiritual Workings
+
+1. Ultimate Spiritual Protection Spell
+2. Return to Sender – Energy Reversal Spell
+3. Dark Energy & Negativity Banishing
+4. Hex & Curse Breaking Ritual
+5. Spiritual Blockage Destruction
+6. Cord Cutting & Karmic Release
+
+## CATEGORY 9 — LORD KUBER SPECIAL RITUALS
+
+Display the title:
+
+**Lord Kuber – Special Rituals**
+
+1. Kuber Maha Dhan Attraction Ritual
+2. Kuber Business Activation Ritual
+3. Kuber Premium Client Attraction Ritual
+4. Kuber Business Expansion Ritual
+5. Kuber Financial Breakthrough Ritual
+6. Kuber Sudden Fortune Ritual
+7. Kuber Gold & Wealth Attraction Ritual
+8. Kuber Debt Relief Ritual
+9. Kuber Rajyog Dhan Activation Ritual
+10. Kuber Akhand Dhan Samriddhi Ritual
+
+Use elegant wealth-inspired gold, maroon and celestial imagery.
+
+---
+
+# 4. IMPORTANT SERVICES PAGE FUNCTIONALITY
+
+Do not display all hundreds of services in one long unstructured page.
+
+Create a clean browsing experience:
+
+1. Show nine category cards on the main Services page.
+2. Clicking a category opens its own category page or detail view.
+3. Display the relevant subcategories and all listed services.
+4. Add search functionality to find a service by name.
+5. Add filters where useful, such as Love, Money, Beauty, Protection, Healing, Career and General.
+6. Clicking an individual service opens its full detail view.
+7. Add a Book This Service button.
+8. Automatically pass the chosen category and service into the separate Spell Booking Form.
+9. Make the selected service visible in the booking summary.
+10. Add a clear Back to Services navigation option.
+
+All categories and service names must be editable through the admin dashboard.
+
+Do not remove, rename or silently omit any of the services listed in this prompt.
+
+# 5. SEPARATE SPELL BOOKING FORM
+
+IMPORTANT: The Spell Booking Form must be a separate page or dedicated booking section, not mixed into the service catalogue.
+
+Page title:
+
+**Spell Booking – MYSTIHEENA**
+
+Introductory message:
+
+Please provide the following information before booking your spell or ritual.
+
+### A. SPELL BOOKING DETAILS
+
+Create these fields:
+
+1. Full Name — required
+2. Date of Birth — required
+3. Recent Photograph — required
+4. Contact Number — required
+5. Spell / Ritual Name — automatically populated when a visitor comes from a service page
+6. Spell Duration — selectable options
+7. Main Intention / Purpose — required
+8. Brief Explanation of Your Situation — required
+
+### For Love & Relationship Spells
+
+Show these additional fields only when the selected service is related to love or relationships:
+
+- Their Full Name
+- Their Date of Birth (if available)
+- Their Recent Photograph (if available)
+- Your Current Relationship Status
+- Brief Details of Your Situation
+
+### For Money & Business Spells
+
+Show these additional fields when relevant:
+
+- Business / Company Name (if applicable)
+- Current Situation
+- Main Financial or Business Goal
+
+### For Health & Healing Spells
+
+Show these additional fields when relevant:
+
+- Name of the person for whom the ritual is intended
+- Brief description of the intention
+- Confirmation that appropriate medical care is being followed
+
+### Spell Duration Options
+
+Use these exact choices:
+
+- 1 Day
+- 3 Days
+- 5 Days
+- 7 Days
+- 9 Days
+- 11 Days
+- 13 Days
+- 15 Days
+- 17 Days
+- 19 Days
+- 21 Days
+- 41 Days
+
+The user must select a duration before submitting the booking.
+
+### B. PAYMENT & BOOKING CONFIRMATION
+
+Fields:
+
+- Selected Service — automatically populated
+- Selected Package — admin-configurable
+- Total Amount — based on the selected package and admin-configured price
+- Payment Screenshot — upload required
+- Additional Notes — optional
+
+Show a final booking summary before submission.
+
+### C. IMPORTANT NOTES
+
+Display:
+
+1. Complete and accurate information is required for your booking.
+2. Advance payment is mandatory.
+3. Please send all details together in one submission.
+4. Spell bookings are subject to availability.
+5. No free consultations are available.
+
+Submit button:
+
+**Submit Spell Booking**
+
+After successful submission:
+- Save all booking details to the database.
+- Generate a unique booking reference.
+- Display a successful submission confirmation.
+- Notify the admin through the dashboard.
+- Provide a WhatsApp contact option.
+- Show that the booking is awaiting confirmation.
+- Do not mark the booking as confirmed just because the form was submitted.
+
+# 6. SEPARATE TAROT READING BOOKING FORM
+
+Create a separate page:
+
+**Tarot Reading Booking – MYSTIHEENA**
+
+### A. TAROT READING DETAILS
+
+Fields:
+
+1. Full Name — required
+2. Date of Birth — required
+3. Recent Photograph — optional
+4. Contact Number — required
+5. Reading Type — required
+6. Number of Questions — required
+7. Your Questions — required
+
+### For Relationship / Ex-Lover Readings
+
+Show:
+
+- Your Full Name
+- Your Date of Birth
+- Their Full Name (if available)
+- Their Date of Birth (if available)
+- Brief Relationship Background
+- Specific Questions You Want Answered
+
+### For Career / Business Readings
+
+Show:
+
+- Your Current Career / Job Status
+- Business Details (if applicable)
+- Your Main Concern or Question
+
+### B. PAYMENT & BOOKING CONFIRMATION
+
+Fields:
+
+- Selected Service
+- Selected Package
+- Total Amount
+- Payment Screenshot
+- Preferred Appointment Date
+
+The appointment date must be selected from available dates. Prevent double bookings.
+
+### C. IMPORTANT NOTES
+
+1. Complete and accurate information is required.
+2. Advance payment is mandatory.
+3. Please send all details together.
+4. Tarot appointments are subject to availability.
+5. No free consultations are available.
+
+Submit button:
+
+**Submit Tarot Booking**
+
+After submission, save the request and show its booking reference and pending confirmation status.
+
+# 7. SPELL BOOKING POLICY & TERMS
+
+Create a separate, clearly readable Spell Booking Policy page.
+
+Display these terms:
+
+### Duration of Spells
+
+- Available durations: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21 and 41 days.
+- Work continues for the selected duration.
+- The start date will be communicated before the work begins.
+- Daily updates may include photos, videos or voice messages, subject to the schedule and availability.
+- Updates do not guarantee results.
+
+### Payment Policy
+
+- 100% advance payment is mandatory.
+- No booking is accepted without payment.
+- Payments are non-refundable once made.
+- No cancellations or refunds after payment.
+- Clients must share payment screenshots for verification.
+
+### Consultation Policy
+
+- Paid consultation fee: ₹1,100.
+- Consultation charges are separate from spell charges unless otherwise agreed.
+- No free consultations through DMs.
+
+### Communication Policy
+
+- Clients are requested to remain patient.
+- Repeated calls and messages do not speed up the work.
+- Please respect working hours.
+- Harassment or abusive behaviour may result in blocking.
+
+### Booking Conditions
+
+- Choose your spell and duration carefully.
+- Duration changes require approval.
+- Provide accurate information.
+- Do not combine conflicting spells without discussing them first.
+- All bookings are subject to availability.
+- Mystiheena confirms the start date and duration.
+- Mystiheena reserves the right to refuse inappropriate bookings.
+- Private ritual media must not be publicly shared without permission.
+
+### Important Disclaimer
+
+Spiritual practices do not guarantee specific results and are not a substitute for medical, legal, financial or other professional advice. Health-related clients should continue appropriate medical care.
+
+### Acceptance
+
+By completing payment, the client confirms acceptance of these terms.
+
+**Respect the work. Respect the process. Respect the boundaries.**
+
+With Love & Light,
+
+🔮 MYSTIHEENA
+
+Add a mandatory checkbox on the Spell Booking Form:
+
+"I have read and agree to the Spell Booking Policy & Terms."
+
+The booking form cannot be submitted until the checkbox is selected.
+
+# 8. GALLERY PAGE — PHOTOS AND TWO VIDEOS
+
+Preserve all existing gallery photographs and the current gallery functionality.
+
+Create a premium gallery experience with:
+- Existing photographs.
+- Existing category filters.
+- Smooth image reveal animations.
+- Beautiful overlapping image compositions.
+- Click-to-open lightbox.
+- Previous and next navigation.
+- Close button.
+- Mobile-friendly viewing.
+
+Add a separate video section titled:
+
+**Moments Beyond the Ordinary**
+
+Include the two videos I provide.
+
+Requirements:
+- Use my exact uploaded videos.
+- Do not replace them with stock footage or AI-generated videos.
+- Give each video an attractive cinematic thumbnail.
+- Use elegant reveal animations.
+- Add a play icon and hover interaction.
+- Open videos in a premium modal/lightbox player.
+- Include play, pause, mute and close controls.
+- Do not autoplay videos with sound.
+- Lazy-load videos for performance.
+- Make the section responsive.
+
+# 9. ANIMATED MYSTICAL BACKGROUND
+
+Upgrade the existing background design across the website.
+
+Create an elegant animated maroon and gold visual system:
+- Subtle flowing golden SVG lines.
+- Slow-moving light particles.
+- Small celestial details.
+- Soft glowing gold accents.
+- Elegant animated backgrounds.
+- Smooth scroll-reveal animations.
+- Gentle hover animations on service cards.
+- Subtle transitions between sections.
+
+The animations should feel premium, elegant and mystical — not distracting.
+
+Performance requirements:
+- Optimise for mobile.
+- Avoid heavy animation libraries where unnecessary.
+- Respect reduced-motion accessibility preferences.
+- Do not reduce text readability.
+- Keep animations smooth and lightweight.
+
+# 10. REVIEW SYSTEM — REAL-TIME FUNCTIONALITY
+
+Fix and verify the existing Reviews page.
+
+The customer must be able to:
+1. Enter their name.
+2. Select a star rating.
+3. Select the service.
+4. Write a review.
+5. Submit the review.
+6. See the submitted review appear on the Reviews page automatically.
+
+Use the existing Supabase backend if that is what the project already uses.
+
+Create or verify a reviews table with:
+
+- id
+- customer_name
+- rating
+- service_name
+- review_text
+- status
+- created_at
+
+New reviews should have status `published` by default.
+
+Requirements:
+- Insert the review successfully into the database before displaying it as submitted.
+- Fetch published reviews automatically.
+- Display newest reviews first.
+- Update the page using Supabase real-time subscriptions.
+- Update the average rating and review count.
+- Allow admins to hide or delete reviews.
+- Public visitors can read published reviews and submit reviews only.
+- Only authenticated admins can manage reviews.
+- Never expose the Supabase service-role key in frontend code.
+- Apply appropriate database security and Row Level Security.
+- Add basic spam protection and submission rate limits.
+- Show clear success and error messages.
+
+Do not require manual admin approval for every new review. New reviews should appear automatically after successful submission.
+
+Test persistence by submitting a review and refreshing the page or opening it in another browser.
+
+# 11. BOOKING MANAGEMENT & ADMIN DASHBOARD
+
+Preserve the existing admin dashboard and extend it.
+
+Create management sections for:
+
+### Services Management
+- Add categories.
+- Edit categories.
+- Delete categories.
+- Add services.
+- Edit service descriptions.
+- Configure prices.
+- Configure available packages.
+- Configure durations.
+- Activate or deactivate services.
+- Reorder service categories.
+
+### Spell Bookings
+- View all spell booking requests.
+- View complete customer information.
+- View uploaded photographs and payment screenshots securely.
+- View selected ritual and duration.
+- Verify payments.
+- Update booking status.
+- Add internal notes.
+- Contact clients through WhatsApp.
+
+### Tarot Bookings
+- View all Tarot requests.
+- View questions and selected reading types.
+- View appointment preferences.
+- Manage available dates.
+- Confirm or cancel appointments.
+- Prevent double booking.
+
+### Gallery Management
+- Upload photographs.
+- Upload videos.
+- Edit gallery categories.
+- Delete or replace media.
+- Change display order.
+
+### Reviews Management
+- View reviews.
+- Hide reviews.
+- Delete reviews.
+
+### Contact & Inquiries
+- View customer messages.
+- Update inquiry status.
+- Contact customers.
+
+Use appropriate admin authentication and permissions. Do not expose private client data to public visitors.
+
+# 12. SECURE BACKEND & DATABASE
+
+This is a real business website, not just a frontend demo.
+
+Use the existing backend and database where possible. If the project already uses Supabase, continue using it rather than creating an unnecessary second backend.
+
+Create or verify the required database tables:
+
+- services_categories
+- services
+- spell_bookings
+- tarot_bookings
+- reviews
+- contact_inquiries
+- gallery_media
+- admin_users
+- availability
+- booking_packages
+
+Requirements:
+- Secure database access.
+- Row Level Security.
+- Proper authentication for admin operations.
+- Secure file storage for customer photographs and payment screenshots.
+- Private storage buckets for sensitive customer uploads.
+- Public access only to approved public gallery content and published reviews.
+- Validate form inputs on the server.
+- Prevent unauthorised database changes.
+- Never expose secret API keys.
+- Store booking and payment records reliably.
+- Add timestamps and unique booking references.
+
+Customer photographs, dates of birth, personal questions and payment screenshots must remain private. Do not display them in the public gallery or public website.
+
+# 13. WHATSAPP INTEGRATION
+
+Use the official contact number:
+
++91 98111 21756
+
+Create a WhatsApp button across important pages.
+
+Use a prefilled message for:
+- General inquiries.
+- Spell booking questions.
+- Tarot booking questions.
+- Service inquiries.
+
+After form submission, provide an option to contact Mystiheena on WhatsApp with the booking reference.
+
+Opening WhatsApp must not automatically mark a booking as confirmed.
+
+# 14. HOMEPAGE
+
+Preserve and improve the existing homepage.
+
+Main heading:
+
+**Discover the Mysteries Within.**
+
+Supporting text:
+
+Explore tarot readings, spiritual guidance and personalised mystical experiences created around your intentions and journey.
+
+Buttons:
+- Explore Services
+- Book a Consultation
+
+Keep the existing animated Tarot entrance with:
+- The Moon
+- The High Priestess
+- The Star
+
+Include a skip option and a replay option. Do not repeatedly force returning visitors to watch the intro.
+
+Homepage sections:
+1. Hero section.
+2. About Mystiheena preview.
+3. Featured service categories.
+4. Featured rituals and Tarot readings.
+5. Gallery preview.
+6. Customer reviews.
+7. Booking call to action.
+8. Contact and social links.
+
+Use real photos and media supplied by me. Do not invent client testimonials or impact statistics.
+
+# 15. NAVIGATION & WEBSITE PAGES
+
+Maintain a simple navigation system with:
+
+- Home
+- About
+- Services
+- Gallery
+- Reviews
+- Spell Booking
+- Tarot Booking
+- Booking Policy
+- Contact
+
+Keep the navigation mobile-friendly with a clean menu.
+
+Make all buttons, links, forms, filters and page transitions functional.
+
+# 16. FINAL TESTING REQUIREMENTS
+
+Before completing the update, test the following:
+
+1. All nine service categories are visible.
+2. Every category opens correctly.
+3. Every listed service appears under its correct category.
+4. Individual service detail views work.
+5. The selected service transfers correctly to the Spell Booking Form.
+6. Conditional booking fields appear for the relevant service types.
+7. Spell duration selection works.
+8. Tarot booking form works separately.
+9. Payment screenshot uploads securely.
+10. Booking requests save to the database.
+11. Booking references are generated.
+12. Admin can view and manage bookings.
+13. Review submissions appear automatically after successful database insertion.
+14. Reviews remain visible after refresh.
+15. Both supplied gallery videos play correctly.
+16. Gallery images and filters work.
+17. Background animations work smoothly on mobile and desktop.
+18. WhatsApp links open the correct number.
+19. Policy acceptance is required before spell booking submission.
+20. Private client data cannot be accessed publicly.
+21. Existing website features have not been broken or removed.
+
+# FINAL DEVELOPMENT INSTRUCTION
+
+Do not rebuild the website unnecessarily.
+
+First inspect the existing project, identify the current pages, components, database tables, storage, authentication, booking flows and existing integrations.
+
+Then update the existing project carefully.
+
+Preserve existing working functionality. Reuse existing components and backend integrations wherever possible.
+
+Do not create fake buttons, placeholder forms or frontend-only features.
+
+Every booking form must save real data. Every admin action must work. Every service category must display its complete catalogue.
+
+Prioritise the Services page, separate booking forms, secure backend, and admin management.
+
+The final result should feel like a premium, established mystical spiritual brand — elegant, distinctive, responsive, trustworthy and easy to navigate.
+
+**Brand: MYSTIHEENA**
+
+With Love & Light. 🌙
